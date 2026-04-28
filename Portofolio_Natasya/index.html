@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Natasya Irdina | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <canvas id="cosmic-bg"></canvas>
+
+    <!-- ========== NAVBAR ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">Portofolio<span></span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Beranda</a></li>
+                <li><a href="#about" class="nav-link">Tentang</a></li>
+                <li><a href="#skills" class="nav-link">Keahlian</a></li>
+                <li><a href="#contact" class="nav-link">Kontak</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="home">
+        <div class="hero-content fade-in">
+            <p class="hero-subtitle"><span id="typing-text"></span><span class="cursor">|</span></p>
+            <h1 class="hero-title">Natasya <span class="highlight">Irdina</span></h1>
+            <p class="hero-description">Pelajar SMK yang sedang belajar di dunia koding & teknologi. Membangun ide menjadi karya digital yang berdampak.</p>
+            <div class="hero-buttons">
+                <a href="#about" class="btn btn-primary">Kenali Saya</a>
+                <a href="#skills" class="btn btn-outline">Lihat Skill</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll ke bawah</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title fade-up">Tentang <span class="highlight">Saya</span></h2>
+            <div class="about-card fade-up float-anim">
+                <div class="about-image-wrapper">
+                    <img src="https://i.pravatar.cc/400" alt="Foto Profil Natasya" class="about-image">
+                    <div class="image-blur-overlay">
+                        <p>✦ Hover untuk melihat detail ✦</p>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>Siapa Natasya Irdina?</h3>
+                    <p>Saya adalah pelajar yang percaya bahwa koding bukan hanya tentang sintaks, tapi cara berpikir kreatif. Saya suka bereksperimen, memecahkan bug, dan melihat kode berubah menjadi sesuatu yang nyata.</p>
+                    <p>Saat ini fokus mendalami front-end, dasar back-end, dan desain UI/UX. Siap berkolaborasi dalam proyek nyata!</p>
+                    <div class="about-stats">
+                        <div class="stat"><span class="stat-number">8+</span><span class="stat-label">Proyek Mini</span></div>
+                        <div class="stat"><span class="stat-number">2+</span><span class="stat-label">Tahun Koding</span></div>
+                        <div class="stat"><span class="stat-number">15+</span><span class="stat-label">Tutorial Dibuat</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <h2 class="section-title fade-up">Keahlian <span class="highlight">Saya</span></h2>
+            <div class="skills-grid">
+                <div class="skill-card fade-up pulse-glow" data-delay="0" data-modal-title="HTML5" data-modal-desc="Bahasa markup standar web yang menjadi tulang punggung setiap website. Tanpa HTML, tidak ada struktur yang bisa di-render browser." data-modal-list="Semantic tags & SEO friendly | Form & input validation | Media embed & accessibility | Struktur dokumen yang rapi">
+                    <div class="skill-icon">🌐</div><h3>HTML</h3><p>Fondasi struktur web modern.</p><div class="skill-bar"><div class="skill-progress" data-width="90%"></div></div><span class="skill-percent">90%</span>
+                </div>
+                <div class="skill-card fade-up pulse-glow" data-delay="100" data-modal-title="CSS3" data-modal-desc="Bahasa styling yang membuat web hidup dengan warna, layout, dan animasi. CSS modern memungkinkan desain responsif tanpa JavaScript." data-modal-list="Flexbox & Grid layout | Custom properties (CSS Variables) | Animasi & transition | Responsive & mobile-first design">
+                    <div class="skill-icon">🎨</div><h3>CSS</h3><p>Desain visual & tata letak dinamis.</p><div class="skill-bar"><div class="skill-progress" data-width="85%"></div></div><span class="skill-percent">85%</span>
+                </div>
+                <div class="skill-card fade-up pulse-glow" data-delay="200" data-modal-title="JavaScript" data-modal-desc="Bahasa pemrograman web yang menambahkan interaktivitas, manipulasi DOM, dan logika bisnis di sisi klien." data-modal-list="DOM manipulation & event handling | Async/Await & fetch API | ES6+ syntax & modular JS | Dasar algoritma & problem solving">
+                    <div class="skill-icon">⚡</div><h3>JavaScript</h3><p>Interaktivitas & logika dinamis.</p><div class="skill-bar"><div class="skill-progress" data-width="70%"></div></div><span class="skill-percent">70%</span>
+                </div>
+                <div class="skill-card fade-up pulse-glow" data-delay="300" data-modal-title="Python" data-modal-desc="Bahasa serbaguna yang mudah dibaca, cocok untuk scripting, otomasi, data science, dan dasar pengembangan aplikasi." data-modal-list="Syntax dasar & struktur data | OOP & modular programming | Library populer (requests, pandas) | Dasar scripting & otomasi">
+                    <div class="skill-icon">🐍</div><h3>Python</h3><p>Scripting & logika serbaguna.</p><div class="skill-bar"><div class="skill-progress" data-width="65%"></div></div><span class="skill-percent">65%</span>
+                </div>
+                <div class="skill-card fade-up pulse-glow" data-delay="400" data-modal-title="Git & GitHub" data-modal-desc="Sistem version control untuk melacak perubahan kode, berkolaborasi dengan tim, dan mengelola proyek secara profesional." data-modal-list="Branch, commit & merge workflow | Pull request & code review | GitHub Pages deployment | Dasar collaboration & open source">
+                    <div class="skill-icon">🔀</div><h3>Git & GitHub</h3><p>Version control & kolaborasi.</p><div class="skill-bar"><div class="skill-progress" data-width="75%"></div></div><span class="skill-percent">75%</span>
+                </div>
+                <div class="skill-card fade-up pulse-glow" data-delay="500" data-modal-title="UI/UX Dasar" data-modal-desc="Pemahaman prinsip desain antarmuka yang fokus pada pengalaman pengguna, aksesibilitas, dan estetika visual yang konsisten." data-modal-list="Wireframing & prototyping | Color theory & typography | User flow & accessibility | Figma & basic design system">
+                    <div class="skill-icon">📐</div><h3>UI/UX Dasar</h3><p>Desain berpusat pada pengguna.</p><div class="skill-bar"><div class="skill-progress" data-width="60%"></div></div><span class="skill-percent">60%</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-card fade-up float-anim-delay">
+                <h2>Mari <span class="highlight">Terhubung!</span></h2>
+                <p>Punya ide proyek? Ingin kolaborasi atau sekadar diskusi koding? Saya selalu terbuka untuk peluang baru.</p>
+                <div class="contact-links">
+                    <a href="mailto:natasya@example.com" class="contact-btn">📧 Email</a>
+                    <a href="#" class="contact-btn">💬 WhatsApp</a>
+                    <a href="https://github.com/Natasyairdn" class="contact-btn">🐙 GitHub</a>
+                    <a href="https://www.linkedin.com/in/natasya-irdina-65951b406/" class="contact-btn">🔗 LinkedIn</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Natasya<span>.</span></h3>
+                    <p>Dibuat dengan ❤️, ☕ & baris kode.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Beranda</a>
+                    <a href="#about">Tentang</a>
+                    <a href="#skills">Keahlian</a>
+                    <a href="#contact">Kontak</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Natasya Irdina. Semua hak dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== SKILL MODAL ========== -->
+    <div class="modal-overlay" id="skillModal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-icon" id="modalIcon"></div>
+            <h2 id="modalTitle">Skill</h2>
+            <p id="modalDesc">Deskripsi skill akan muncul di sini.</p>
+            <div class="modal-details">
+                <h3>📚 Fokus Pembelajaran:</h3>
+                <ul id="modalList"></ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
